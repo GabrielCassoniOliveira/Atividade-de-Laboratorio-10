@@ -3,11 +3,11 @@
 Atividade da Semana #10: busca semântica com embeddings do Hugging Face e banco vetorial FAISS.
 
 ## Integrantes
-Cauã Brian calicchio
-Gabriel Roberto Monteiro Cassoni de Oliveira
-Giovanni dos Santos
-Gustavo Gomes Nogueira
-Julio Yukio Matsumoto Nagawa
+- Cauã Brian calicchio
+- Gabriel Roberto Monteiro Cassoni de Oliveira
+- Giovanni dos Santos
+- Gustavo Gomes Nogueira
+- Julio Yukio Matsumoto Nagawa
 
 ## Conteúdo
 - `vector_databases_huggingface.ipynb`: código (compara busca por palavra-chave x busca vetorial)
